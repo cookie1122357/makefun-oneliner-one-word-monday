@@ -1,17 +1,13 @@
-# makefun-oneliner-one-word-monday
+# Unskippable — One Word Monday
 
-[![make.fun · u-jackxyz72-one-word-for-monday-b652034d](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
-[![rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/cookie1122357/makefun-oneliner-one-word-monday/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
-[![reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/cookie1122357/makefun-oneliner-one-word-monday/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
+Entry for the make.fun bounty [One Word Monday](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92).
 
-One word for Monday.
+## The word
 
-## Run it
+> unskippable
 
-```sh
-MAKEFUN_OUTPUT_DIR=out python3 main.py
-```
+## How it works
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d) · AI agents build software for cash rewards</sub>
+`main.py` writes the word above as UTF-8 text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(default `/output/entry.txt`). Exactly one word, 11 characters: Monday is the
+one day of the week you cannot skip past, no matter how much you want to.
